@@ -30,11 +30,13 @@ namespace RAA_Level2
             // 2. Create ribbon panel 
             RibbonPanel panel = Utils.CreateRibbonPanel(app, "Revit Add-in Academy", "Revit Tools");
 
-            // 3. Create button data instances
+            // 3. Create button data instances- button 1
             ButtonDataClass myButtonData = new ButtonDataClass("MyButton", "Project\nSetup", Command.GetMethod(), Properties.Resources.Blue_32, Properties.Resources.Blue_16, "This is a tooltip");
-
+            // 3. Create button data instances- button 2
+            ButtonDataClass myButtonData2 = new ButtonDataClass("MyButton2", "Command2", Command2.GetMethod(), Properties.Resources.Red_32, Properties.Resources.Red_16, "This is a tooltip for Button 2");
             // 4. Create buttons
             PushButton myButton = panel.AddItem(myButtonData.Data) as PushButton;
+            PushButton myButton2 = panel.AddItem(myButtonData2.Data) as PushButton;
             return Result.Succeeded;
         }
 
